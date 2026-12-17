@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a4b4ff950a6ac0e47857c14b9c9abac7, type: 3}
+  m_Name: EventIcons_WelcomeWindowSettings
+  m_EditorClassIdentifier: 
+  AssetName: <size=23>FREE Holiday &<br>Event Icons
+  Version: 1.0.0
+  HeaderText: 'Welcome to<br>[AssetName]'
+  AssetDescription: If you have any questions, suggestions, or need help, feel free
+    to reach out using the links below.
+  FeedbackText: "<size=18><b>Thank you for your support! \U0001F389</size></b><br>Hello!
+    Please consider leaving a <b>Review</b>.Your feedback helps me continue improving
+    and supporting this tool."
+  AssetIcon: {fileID: -2278566297644842510, guid: 8aadfa68fcf1a924bbb55bb7e2f6bf80, type: 3}
+  IconSize: {x: 96, y: 96}
+  DocumentationLink: https://docs.google.com/document/d/1PKtBB8uSdNHY5iPvgSZCeZfgXfBcg-pM5A5WJnTxYxI/edit?usp=sharing
+  ChangelogLink: https://docs.google.com/document/d/1PKtBB8uSdNHY5iPvgSZCeZfgXfBcg-pM5A5WJnTxYxI/edit?usp=sharing
+  DiscordLink: https://discord.com/invite/Vrv7cqPJwz
+  AssetStoreLink: https://assetstore.unity.com/publishers/92962
+  AssetGroups:
+  - GroupName: See my other Assets
+    Assets:
+    - Name: Advanced Scroller
+      Description: Scroller for Unity with smooth animations. Easy to use, highly
+        customizable scroller for menus, shops, inventories, and mobile UI.
+      PreviewSprites:
+      - {fileID: 21300000, guid: 957439d69f48ad74481b189d76574a42, type: 3}
+      - {fileID: 21300000, guid: 407c5a7619c72244fb44542898a41b7a, type: 3}
+      - {fileID: 21300000, guid: 8f442462651144049af04383f41f5777, type: 3}
+      - {fileID: 21300000, guid: 0a017487c9cf001419cc8b27a7b1ec18, type: 3}
+      StarRating: 5
+      AssetStoreURL: https://assetstore.unity.com/packages/tools/gui/advanced-scroller-animated-269159
+    - Name: DevMenu
+      Description: In-game debug console to help you test your game by simply adding
+        [DevMenu] above your's methods.
+      PreviewSprites:
+      - {fileID: -7545661620909435774, guid: ae863c84db331c74abfd1c3702605bbe, type: 3}
+      - {fileID: 8207135096011831472, guid: 3c9a6c57ae42c6f45aae2f2e72ec5279, type: 3}
+      - {fileID: -7211749319621279417, guid: fe93dcbfc89fe7c4b8082b689a46768d, type: 3}
+      StarRating: 4
+      AssetStoreURL: https://assetstore.unity.com/packages/tools/utilities/devmenu-debug-console-298912
